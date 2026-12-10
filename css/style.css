@@ -1,0 +1,146 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    background-color: #07120c;
+    color: #f2fbf5;
+    font-family: Arial, sans-serif;
+    font-size: 16px;
+    line-height: 1.6;
+}
+
+nav {
+    background-color: #0d1f15;
+    border-bottom: 2px solid #4ade80;
+    padding: 14px 24px;
+}
+
+nav ul {
+    list-style-type: none;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+nav a {
+    color: #4ade80;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #ffffff;
+    text-decoration: underline;
+}
+
+header {
+    background-color: #0b1a12;
+    padding: 36px 24px;
+    border-bottom: 1px solid #1f4d34;
+    text-align: center;
+}
+
+h1 {
+    color: #4ade80;
+    font-size: 32px;
+    margin-bottom: 10px;
+}
+
+h2 {
+    color: #4ade80;
+    font-size: 24px;
+    margin-bottom: 14px;
+}
+
+h3 {
+    color: #86efac;
+    font-size: 19px;
+    margin-bottom: 8px;
+}
+
+p {
+    color: #f2fbf5;
+    margin-bottom: 12px;
+}
+
+main {
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 28px 20px;
+}
+
+section {
+    background-color: #0d1f15;
+    border: 1px solid #1f4d34;
+    border-radius: 6px;
+    padding: 22px;
+    margin-bottom: 24px;
+}
+
+article {
+    background-color: #09170f;
+    border-left: 4px solid #4ade80;
+    padding: 16px;
+    margin-top: 14px;
+}
+
+main ul {
+    margin: 12px 0 18px 24px;
+    list-style-type: disc;
+}
+
+main li {
+    color: #f2fbf5;
+    margin-bottom: 6px;
+}
+
+main a {
+    color: #4ade80;
+}
+
+img {
+    display: block;
+    max-width: 100%;
+    height: auto;
+    margin: 16px auto;
+    border: 2px solid #4ade80;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 14px;
+}
+
+thead {
+    background-color: #143322;
+}
+
+th {
+    color: #4ade80;
+    border: 1px solid #2c6b49;
+    padding: 10px;
+    text-align: left;
+}
+
+td {
+    color: #f2fbf5;
+    border: 1px solid #2c6b49;
+    padding: 10px;
+}
+
+footer {
+    background-color: #0b1a12;
+    border-top: 2px solid #4ade80;
+    padding: 20px 24px;
+    text-align: center;
+}
+
+footer p {
+    color: #86efac;
+    font-size: 14px;
+    margin-bottom: 4px;
+}
